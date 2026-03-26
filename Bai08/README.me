@@ -1,0 +1,6 @@
+sau khi setMe(p) chỉ có 1 đối tượng Person dù có 2 tham chiếu là biến p trên stack và thuộc tính me của đối tượng, cả 2 cùng trỏ đến 1 đối tượng
+sau khi p = null đối tượng không bị xoá luôn vì đối tượng còn có thể tiếp cận được thông qua tham chiếu me trong chính nó
+đối tượng Person có thể được truy cập lại nếu có một phương thức tĩnh hoặc biến toàn cục lưu trữ tham chiếu, globalRef = p
+đối tượng được tạo -> còn tham chiếu hay ko?
+có - sống không bị gc
+ko - rác sẵn sàng bị gc - gc chạy khi cần ko xác định tgian - giải phóng bộ nhớ
